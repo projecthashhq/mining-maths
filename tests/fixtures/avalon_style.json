@@ -1,0 +1,10 @@
+{
+ "_comment": "SYNTHETIC. Written by hand to exercise the parser; not recorded from a real machine.",
+ "replies": {
+  "summary": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 11, \"Msg\": \"Summary\", \"Description\": \"synthetic\"}], \"SUMMARY\": [{\"Elapsed\": 3600, \"MHS av\": 50400000.0, \"MHS 30s\": 50500000.0, \"MHS 1m\": 50450000.0, \"Accepted\": 150, \"Rejected\": 0, \"Hardware Errors\": 2}], \"id\": 1}",
+  "stats": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 70, \"Msg\": \"CGMiner stats\", \"Description\": \"synthetic\"}], \"STATS\": [{\"STATS\": 0, \"ID\": \"AVA0\", \"Elapsed\": 3600, \"MM ID0\": \"Ver[SYNTHETIC] Elapsed[3600] HW[2] Temp[25] TMax[75] TAvg[66] Fan1[3700] Fan2[3650] FanR[55%] PS[0 1200 1280 220 2800 1280] GHSmm[51000.00] GHSavg[50400.00] MGHS[16700.00 16800.00 16900.00] MTmax[75 72 74] MTavg[65 63 66]\"}], \"id\": 1}",
+  "pools": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 7, \"Msg\": \"1 Pool(s)\", \"Description\": \"synthetic\"}], \"POOLS\": [{\"POOL\": 0, \"URL\": \"stratum+tcp://pool.example:3333\", \"Status\": \"Alive\", \"Priority\": 0, \"User\": \"example.worker1\", \"Stratum Active\": true}], \"id\": 1}",
+  "devs": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 9, \"Msg\": \"1 ASC(s)\", \"Description\": \"synthetic\"}], \"DEVS\": [{\"ASC\": 0, \"Name\": \"AVA\", \"Temperature\": 25.0, \"MHS av\": 50400000.0}], \"id\": 1}",
+  "version": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 22, \"Msg\": \"versions\", \"Description\": \"synthetic\"}], \"VERSION\": [{\"CGMiner\": \"4.11.1\", \"API\": \"3.7\", \"PROD\": \"Synthetic C\"}], \"id\": 1}"
+ }
+}

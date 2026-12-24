@@ -1,0 +1,7 @@
+name,algorithm,hashrate,watts,source,checked
+Whatsminer M50S++ 158T,sha256,158TH,3476,https://aws-microbt-com-bucket.s3.us-west-2.amazonaws.com/%E7%A5%9E%E9%A9%ACM50S%2B%2B_1760946994415.pdf,2026-12-25
+Whatsminer M60 172T,sha256,172TH,3422,https://aws-microbt-com-bucket.s3.us-west-2.amazonaws.com/%E7%A5%9E%E9%A9%ACM60_1760948359225.pdf,2026-12-25
+Whatsminer M60S 186T,sha256,186TH,3441,https://aws-microbt-com-bucket.s3.us-west-2.amazonaws.com/%E7%A5%9E%E9%A9%ACM60S_1760948325401.pdf,2026-12-25
+Whatsminer M70S 258T,sha256,258TH,3500,https://aws-microbt-com-bucket.s3.us-west-2.amazonaws.com/WhatsMinerM70S_1775811411924.pdf,2026-12-25
+Sealminer A3 Air 260T,sha256,260TH,3640,https://www.bitdeer.com/announcement/sealminer-a3-series-is-here--next-gen-mining-with-higher-hashrate-and-efficiency,2026-12-25
+Sealminer A3 Pro Air 290T,sha256,290TH,3625,https://www.bitdeer.com/announcement/sealminer-a3-series-is-here--next-gen-mining-with-higher-hashrate-and-efficiency,2026-12-25

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mining-maths"
+version = "1.0.0"
+description = "Mining formulas, a command line and a read-only port 4028 reader for people who run ASIC miners"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Project Hash", email = "info@projecthash.net" }]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/projecthashhq/mining-maths"
+
+[project.scripts]
+mining-maths = "mining_maths.cli:main"
+
+[tool.setuptools]
+packages = ["mining_maths"]
+
+[tool.setuptools.package-data]
+mining_maths = ["py.typed"]

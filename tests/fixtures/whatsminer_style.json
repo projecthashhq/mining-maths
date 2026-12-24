@@ -1,0 +1,9 @@
+{
+ "_comment": "SYNTHETIC. Written by hand to exercise the parser; not recorded from a real machine.",
+ "request_key": "cmd",
+ "replies": {
+  "summary": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 11, \"Msg\": \"Summary\", \"Description\": \"synthetic\"}], \"SUMMARY\": [{\"Elapsed\": 7200, \"MHS av\": 180000000.0, \"MHS 5s\": 181000000.0, \"MHS 1m\": 180500000.0, \"Accepted\": 300, \"Rejected\": 3, \"Temperature\": 70.5, \"Fan Speed In\": 4800, \"Fan Speed Out\": 4850, \"Power\": 3330}]}",
+  "devs": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 9, \"Msg\": \"3 ASC(s)\", \"Description\": \"synthetic\"}], \"DEVS\": [{\"ASC\": 0, \"Slot\": 0, \"Status\": \"Alive\", \"Temperature\": 68.0, \"MHS av\": 60000000.0, \"MHS 5s\": 60000000.0, \"MHS 1m\": 60000000.0, \"Effective Chips\": 120, \"Chip Temp Min\": 60.0, \"Chip Temp Max\": 83.0, \"Chip Temp Avg\": 76.0}, {\"ASC\": 1, \"Slot\": 1, \"Status\": \"Alive\", \"Temperature\": 70.5, \"MHS av\": 121000000.0, \"MHS 5s\": 121000000.0, \"MHS 1m\": 121000000.0, \"Effective Chips\": 120, \"Chip Temp Min\": 60.0, \"Chip Temp Max\": 85.5, \"Chip Temp Avg\": 78.5}, {\"ASC\": 2, \"Slot\": 2, \"Status\": \"Alive\", \"Temperature\": 40.0, \"MHS av\": 0.0, \"MHS 5s\": 0.0, \"MHS 1m\": 0.0, \"Effective Chips\": 120, \"Chip Temp Min\": 60.0, \"Chip Temp Max\": 55.0, \"Chip Temp Avg\": 48.0}]}",
+  "pools": "{\"STATUS\": [{\"STATUS\": \"S\", \"When\": 1767225600, \"Code\": 7, \"Msg\": \"1 Pool(s)\", \"Description\": \"synthetic\"}], \"POOLS\": [{\"POOL\": 1, \"URL\": \"stratum+tcp://pool.example:3333\", \"Status\": \"Alive\", \"Priority\": 1, \"User\": \"example.worker1\", \"Stratum Active\": false}]}"
+ }
+}
